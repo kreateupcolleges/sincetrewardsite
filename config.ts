@@ -49,20 +49,20 @@ export const BATCHES: BatchConfig[] = [
   semesters: {
     "1": {
       label: "Semester 1",
-      internals: ["IP1", "IP2"],
+      internals: ["IP1"],
 
       rewardSheets: {
         IP1: {
           id: "1V29XX1eWaaEQ2mAyK1GO60zPR9ToG19APiv9HSoXZyk",
           name: "SINCET_2026-2030_All_S1_IP1_RewardSplit"
         },
-        IP2: {
+       /* IP2: {
           id: "YOUR_IP2_REWARD_SHEET_ID",
           name: "SINCET_2026-2030_S1_IP2_RewardsSplit"
-        }
+        }*/
       },
 
-      internalMarksSheets: {
+      /*internalMarksSheets: {
         IP1: {
           "MECH": { id: "SHEET_ID", name: "MECH" },
           "AIDS": { id: "SHEET_ID", name: "AIDS" },
@@ -95,7 +95,7 @@ export const BATCHES: BatchConfig[] = [
           "AIDS": [],
           "ECE": []
         }
-      }
+      }*/
     }
   }
 }
