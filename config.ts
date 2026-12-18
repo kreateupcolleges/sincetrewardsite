@@ -42,6 +42,63 @@ export const ELITE_AUTH_CONFIG = {
  */
 
 export const BATCHES: BatchConfig[] = [
+
+  {
+  id: 'batch-2026-2030',
+  label: 'Batch 2026 - 2030',
+  semesters: {
+    "1": {
+      label: "Semester 1",
+      internals: ["IP1", "IP2"],
+
+      rewardSheets: {
+        IP1: {
+          id: "1V29XX1eWaaEQ2mAyK1GO60zPR9ToG19APiv9HSoXZyk",
+          name: "SINCET_2026-2030_All_S1_IP1_RewardSplit"
+        },
+        IP2: {
+          id: "YOUR_IP2_REWARD_SHEET_ID",
+          name: "SINCET_2026-2030_S1_IP2_RewardsSplit"
+        }
+      },
+
+      internalMarksSheets: {
+        IP1: {
+          "MECH": { id: "SHEET_ID", name: "MECH" },
+          "AIDS": { id: "SHEET_ID", name: "AIDS" },
+          "CSE": { id: "SHEET_ID", name: "CSE" },
+          "ECE": { id: "SHEET_ID", name: "ECE" },
+          "IT": { id: "SHEET_ID", name: "IT" },
+          "AIML": { id: "SHEET_ID", name: "AIML" }
+        },
+        IP2: {
+          "MECH": { id: "SHEET_ID", name: "MECH" },
+          "AIDS": { id: "SHEET_ID", name: "AIDS" },
+          "CSE": { id: "SHEET_ID", name: "CSE" },
+          "ECE": { id: "SHEET_ID", name: "ECE" },
+          "IT": { id: "SHEET_ID", name: "IT" },
+          "AIML": { id: "SHEET_ID", name: "AIML" }
+        }
+      },
+
+      subjectConfig: {
+        defaultMaxMarks: {
+          Theory: 16,
+          Lab: 16,
+          "Lab + Theory": 16
+        },
+        departments: {
+          "CSE": [],
+          "IT": [],
+          "MECH": [],
+          "AIML": [],
+          "AIDS": [],
+          "ECE": []
+        }
+      }
+    }
+  }
+}
   // --------------------------------------------------------------------------
   // BATCH 1: 2025 - 2028 (1st Year)
   // --------------------------------------------------------------------------
