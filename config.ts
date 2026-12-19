@@ -62,40 +62,112 @@ export const BATCHES: BatchConfig[] = [
         }*/
       },
 
-      /*internalMarksSheets: {
+      internalMarksSheets: {
         IP1: {
-          "MECH": { id: "SHEET_ID", name: "MECH" },
-          "AIDS": { id: "SHEET_ID", name: "AIDS" },
-          "CSE": { id: "SHEET_ID", name: "CSE" },
-          "ECE": { id: "SHEET_ID", name: "ECE" },
-          "IT": { id: "SHEET_ID", name: "IT" },
-          "AIML": { id: "SHEET_ID", name: "AIML" }
+         "MECH": { id: "1c0ozkB07zT712oW8z-mUZ4XGgH5cgJpGPwO-6Gf_J3c", name: "MECH" },
+"AIDS": { id: "1bE0qI_3XEA0NmMo1hf7XHennnHaR18CBTExKzGm1mZg", name: "AIDS" },
+"CSE": { id: "1AjDaf03ZH6Op1Zy6ySuYQ7Glr6JMC_z5pJqYSqgM0KY", name: "CSE" },
+"ECE": { id: "1nBdAPJEuv9llVNyVOS2h1tEVQDp8GbLSzMXRCyBByQU", name: "ECE" },
+"IT": { id: "1EKsaf9Lzcz9I9PLry6DZJ9m2QpzWWbDBItan_8c-xdY", name: "IT" },
+"AIML": { id: "1c1NFxH0fc5ykuqAlzANoxKEZBXoSLd-oipuP3M0I61M", name: "AIML" },
+"EEE": { id: "17gM4eBM8f43Ss_FXSnFHrAddePgmCF7xA5nWN5_Y--o", name: "EEE" }
         },
-        IP2: {
+        /*IP2: {
           "MECH": { id: "SHEET_ID", name: "MECH" },
           "AIDS": { id: "SHEET_ID", name: "AIDS" },
           "CSE": { id: "SHEET_ID", name: "CSE" },
           "ECE": { id: "SHEET_ID", name: "ECE" },
           "IT": { id: "SHEET_ID", name: "IT" },
           "AIML": { id: "SHEET_ID", name: "AIML" }
-        }
+        }*/
       },
 
       subjectConfig: {
         defaultMaxMarks: {
-          Theory: 16,
-          Lab: 16,
-          "Lab + Theory": 16
+          Theory: 8,
+          Lab: 8,
+          "Lab + Theory": 8
         },
         departments: {
-          "CSE": [],
-          "IT": [],
-          "MECH": [],
-          "AIML": [],
-          "AIDS": [],
-          "ECE": []
+          "CSE": [
+  { code: "26MA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26TA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26EN1T01", type: "Theory", maxMarks: 8 },
+  { code: "26PH1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CY1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CS1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CS1I02", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26ME1L01", type: "Lab", maxMarks: 8 }
+],
+
+"IT": [
+  { code: "26MA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26TA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26EN1T01", type: "Theory", maxMarks: 8 },
+  { code: "26PH1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CY1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CS1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CS1I02", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26ME1L01", type: "Lab", maxMarks: 8 }
+],
+
+"AIDS": [
+  { code: "26MA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26TA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26EN1T01", type: "Theory", maxMarks: 8 },
+  { code: "26PH1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CY1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CS1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CS1I02", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26ME1L01", type: "Lab", maxMarks: 8 }
+],
+
+"AIML": [
+  { code: "26MA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26TA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26EN1T01", type: "Theory", maxMarks: 8 },
+  { code: "26PH1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CY1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CS1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CS1I02", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26ME1L01", type: "Lab", maxMarks: 8 }
+],
+
+"ECE": [
+  { code: "26MA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26EE1T01", type: "Theory", maxMarks: 8 },
+  { code: "26TA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26EN1T01", type: "Theory", maxMarks: 8 },
+  { code: "26PH1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CY1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CS1I02", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26ME1I02", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26ME1L01", type: "Lab", maxMarks: 8 }
+],
+
+"EEE": [
+  { code: "26MA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26TA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26EN1T01", type: "Theory", maxMarks: 8 },
+  { code: "26PH1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CY1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CS1I03", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26ME1I02", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26ME1L01", type: "Lab", maxMarks: 8 }
+],
+
+"MECH": [
+  { code: "26MA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26TA1T01", type: "Theory", maxMarks: 8 },
+  { code: "26EN1T01", type: "Theory", maxMarks: 8 },
+  { code: "26PH1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26CY1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26EE1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26ME1I01", type: "Lab + Theory", maxMarks: 8 },
+  { code: "26ME1L01", type: "Lab", maxMarks: 8 }
+]
         }
-      }*/
+      }
     }
   }
 },
