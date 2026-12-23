@@ -49,7 +49,7 @@ export const BATCHES: BatchConfig[] = [
   semesters: {
     "1": {
       label: "Semester 1",
-      internals: ["IP1"],
+      internals: ["IP1","IP2"],
 
       rewardSheets: {
         IP1: {
