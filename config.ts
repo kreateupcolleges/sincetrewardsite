@@ -56,10 +56,10 @@ export const BATCHES: BatchConfig[] = [
           id: "1V29XX1eWaaEQ2mAyK1GO60zPR9ToG19APiv9HSoXZyk",
           name: "SINCET_2026-2030_All_S1_IP1_RewardSplit"
         },
-       /* IP2: {
-          id: "YOUR_IP2_REWARD_SHEET_ID",
-          name: "SINCET_2026-2030_S1_IP2_RewardsSplit"
-        }*/
+        IP2: {
+          id: "14kr1EOpvNZm5Rd0gDUe4npjYG5o7ep9yAjQ_3oPIjVo",
+          name: "SINCET_2026-2030_All_S1_IP2_RewardSplit"
+        }
       },
 
       internalMarksSheets: {
