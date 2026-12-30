@@ -72,14 +72,15 @@ export const BATCHES: BatchConfig[] = [
 "AIML": { id: "1c1NFxH0fc5ykuqAlzANoxKEZBXoSLd-oipuP3M0I61M", name: "AIML" },
 "EEE": { id: "17gM4eBM8f43Ss_FXSnFHrAddePgmCF7xA5nWN5_Y--o", name: "EEE" }
         },
-        /*IP2: {
-          "MECH": { id: "SHEET_ID", name: "MECH" },
-          "AIDS": { id: "SHEET_ID", name: "AIDS" },
-          "CSE": { id: "SHEET_ID", name: "CSE" },
-          "ECE": { id: "SHEET_ID", name: "ECE" },
-          "IT": { id: "SHEET_ID", name: "IT" },
-          "AIML": { id: "SHEET_ID", name: "AIML" }
-        }*/
+        IP2: {
+          "MECH": { id: "1s46P5asGTBeefrR3bqzjr5EuDBUREjtijke9scRbBQM", name: "MECH" },
+          "AIDS": { id: "1aVPhk2TsAJQi0n1QoSHno05keGbb2d4S5a_Webyp7Xw", name: "AIDS" },
+          "CSE": { id: "1OPVY-PvqxOm2AhHZS2ek8m2vNWjjvADfCt8_hlTEK88", name: "CSE" },
+          "ECE": { id: "1A7FN4HgJ5Z8hMBfR4JGpTmxyT95y3ay_5x0nySRIRFA", name: "ECE" },
+          "IT": { id: "1YS0e3HQaCtnHXOTwXvXymFrisdvmSLmWv_L_KnRbJAA", name: "IT" },
+          "EEE": { id: "1ztJQC8nuXACn3kRkDwUUg_oeuv0c44k8GGscGYydso4", name: "EEE" },
+          "AIML": { id: "1ZduuNmsmLeGkPD5mEyhFo0dfBecjYikbxfrtUgc0HuU", name: "AIML" }
+        }
       },
 
       subjectConfig: {
